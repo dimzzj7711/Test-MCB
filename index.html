@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PUMA — Official (Clone Demo)</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="left">
+        <button id="btn-menu" class="hamburger" aria-label="Open menu">☰</button>
+        <a href="#" class="logo">PUMA</a>
+      </div>
+
+      <nav id="main-nav" class="nav">
+        <ul class="nav-list">
+          <li><a href="#">Pria</a></li>
+          <li><a href="#">Wanita</a></li>
+          <li><a href="#">Anak</a></li>
+          <li><a href="#">Koleksi</a></li>
+          <li><a href="#">Promo</a></li>
+        </ul>
+      </nav>
+
+      <div class="right">
+        <button class="icon">🔍</button>
+        <button class="icon">🛒</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO CAROUSEL -->
+  <section class="hero">
+    <div class="hero-slider" id="hero-slider">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1600&auto=format&fit=crop');">
+        <div class="slide-inner">
+          <h1>FOREVER FASTER</h1>
+          <p>Koleksi terbaru. Nyaman. Ringan. Cepat.</p>
+          <a class="btn" href="#">Belanja Sekarang</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1600&auto=format&fit=crop');">
+        <div class="slide-inner">
+          <h1>NEW ARRIVALS</h1>
+          <p>Tampilan urban & performa maksimal.</p>
+          <a class="btn" href="#">Lihat Koleksi</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?q=80&w=1600&auto=format&fit=crop');">
+        <div class="slide-inner">
+          <h1>LIMITED EDITION</h1>
+          <p>Hanya tersedia dalam jumlah terbatas.</p>
+          <a class="btn" href="#">Jelajahi</a>
+        </div>
+      </div>
+
+      <!-- controls -->
+      <button class="hero-prev" aria-label="Previous slide">‹</button>
+      <button class="hero-next" aria-label="Next slide">›</button>
+
+      <!-- dots -->
+      <div class="hero-dots" id="hero-dots"></div>
+    </div>
+  </section>
+
+  <!-- COLLECTION BANNER -->
+  <section class="collections container">
+    <article class="collection">
+      <img src="https://images.unsplash.com/photo-1528701800489-476f5a8d9c49?q=80&w=800&auto=format&fit=crop" alt="Running">
+      <h3>Running</h3>
+    </article>
+
+    <article class="collection">
+      <img src="https://images.unsplash.com/photo-1600180758890-2f4b46d4a3d8?q=80&w=800&auto=format&fit=crop" alt="Training">
+      <h3>Training</h3>
+    </article>
+
+    <article class="collection">
+      <img src="https://images.unsplash.com/photo-1519741491627-55e7a3b4c0ed?q=80&w=800&auto=format&fit=crop" alt="Classics">
+      <h3>Classics</h3>
+    </article>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section class="products container">
+    <h2>Produk Terbaru</h2>
+    <div class="grid">
+      <!-- product card -->
+      <article class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1528701800489-476f5a8d9c49?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="card-body">
+          <h4>RS-X Runner</h4>
+          <p class="price">Rp 1.299.000</p>
+          <div class="card-actions">
+            <button class="btn-outline quickview" data-title="RS-X Runner" data-img="https://images.unsplash.com/photo-1528701800489-476f5a8d9c49?q=80&w=800&auto=format&fit=crop">Quick view</button>
+            <button class="btn">Tambah</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1585386959984-a41552237b1d?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="card-body">
+          <h4>Suede Classic</h4>
+          <p class="price">Rp 999.000</p>
+          <div class="card-actions">
+            <button class="btn-outline quickview" data-title="Suede Classic" data-img="https://images.unsplash.com/photo-1585386959984-a41552237b1d?q=80&w=800&auto=format&fit=crop">Quick view</button>
+            <button class="btn">Tambah</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1596464716121-6b1b7d1d73f8?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="card-body">
+          <h4>Deviate Nitro</h4>
+          <p class="price">Rp 1.599.000</p>
+          <div class="card-actions">
+            <button class="btn-outline quickview" data-title="Deviate Nitro" data-img="https://images.unsplash.com/photo-1596464716121-6b1b7d1d73f8?q=80&w=800&auto=format&fit=crop">Quick view</button>
+            <button class="btn">Tambah</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1542293787938-c9e299b88029?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="card-body">
+          <h4>Minimal Trainer</h4>
+          <p class="price">Rp 899.000</p>
+          <div class="card-actions">
+            <button class="btn-outline quickview" data-title="Minimal Trainer" data-img="https://images.unsplash.com/photo-1542293787938-c9e299b88029?q=80&w=800&auto=format&fit=crop">Quick view</button>
+            <button class="btn">Tambah</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="card-body">
+          <h4>Street Motion</h4>
+          <p class="price">Rp 1.099.000</p>
+          <div class="card-actions">
+            <button class="btn-outline quickview" data-title="Street Motion" data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop">Quick view</button>
+            <button class="btn">Tambah</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop')"></div>
+        <div class="card-body">
+          <h4>Performance Knit</h4>
+          <p class="price">Rp 1.399.000</p>
+          <div class="card-actions">
+            <button class="btn-outline quickview" data-title="Performance Knit" data-img="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop">Quick view</button>
+            <button class="btn">Tambah</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- QUICK VIEW MODAL -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <div class="modal-media"></div>
+      <div class="modal-body">
+        <h3 id="modal-title">Product</h3>
+        <p class="modal-text">Deskripsi singkat produk. Bahan premium, nyaman dipakai sehari-hari.</p>
+        <p class="modal-price">Rp 0</p>
+        <div class="modal-actions">
+          <button class="btn">Tambah ke Keranjang</button>
+          <button id="modal-close-2" class="btn-outline">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="col">
+        <h4>Tentang</h4>
+        <p>Brand sport global. Koleksi & inovasi untuk gaya hidup aktif.</p>
+      </div>
+      <div class="col">
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="#">Kontak</a></li>
+          <li><a href="#">Pengiriman</a></li>
+          <li><a href="#">Pengembalian</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Ikuti Kami</h4>
+        <div class="socials">IG • FB • TW</div>
+      </div>
+    </div>
+
+    <div class="copyright">© 2025 PUMA - demo clone</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
